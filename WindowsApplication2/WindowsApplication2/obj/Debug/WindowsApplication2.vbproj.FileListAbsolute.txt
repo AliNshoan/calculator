@@ -1,0 +1,12 @@
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.exe.config
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.exe
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.pdb
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.xml
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.vbprojResolveAssemblyReference.cache
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Form1.resources
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Form2.resources
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Resources.resources
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.GenerateResource.Cache
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.exe
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.xml
+C:\Users\ALL AtoZ\Desktop\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.pdb
